@@ -1,0 +1,1 @@
+from .utils import UPLOAD_DIR, TESSERACT_CMD
